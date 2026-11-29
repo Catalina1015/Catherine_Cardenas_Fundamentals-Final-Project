@@ -1,0 +1,408 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    color: #ffffff;
+    font-family: Georgia, Garamond, serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    padding-top: 130px; /* Prevents content from sliding under fixed top bar */
+}
+
+/* Fixed Top Bar Navigation */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: #000000;
+    width: 100%;
+    border-bottom: 2px solid #D8B4F8; /* Pastel Purple accent border */
+}
+
+header {
+    background-color: #000000;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #D8B4F8; /* Pastel Purple */
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    background-color: #121212;
+    padding: 12px 20px;
+    width: 100%;
+    justify-content: space-around;
+    box-sizing: border-box;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: all 0.2s ease; 
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: #D8B4F8; 
+    border-bottom: 2px solid #D8B4F8;
+}
+
+nav ul li a:active {
+    background-color: #D8B4F8; 
+    color: #000000;           
+    transform: scale(0.96);   
+}
+
+nav ul li a.active {
+    color: #D8B4F8;
+    border-bottom: 2px solid #D8B4F8;
+}
+
+.hero-section {
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.hero-image-container {
+    position: relative;
+    display: inline-block;
+    max-width: 800px;
+    width: 100%;
+    border: 3px solid #D8B4F8; 
+}
+
+.TechFlower {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: brightness(0.9);
+}
+
+.hero-overlay-text {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    background-color: rgba(0, 0, 0, 0.85); 
+    border: 1px solid #99F6E4; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.hero-overlay-text h2 {
+    margin-top: 0;
+    color: #D8B4F8;
+    font-size: 22px;
+}
+
+.hero-overlay-text p {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Content Sections */
+.content-section {
+    width: 75%;
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #111111;
+    border-left: 4px solid #99F6E4;
+    padding: 30px;
+}
+
+.content-section h2 {
+    color: #D8B4F8;
+    margin-top: 0;
+}
+
+.content-section p {
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+/* Made-Up Book Advertisement Section */
+.ad-section {
+    width: 75%;
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #161616;
+    border: 2px solid #D8B4F8;
+    padding: 25px;
+    text-align: center;
+}
+
+.ad-badge {
+    background-color: #D8B4F8;
+    color: #000000;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.ad-section h3 {
+    color: #99F6E4;
+    margin: 15px 0 10px 0;
+}
+
+.ad-section p {
+    color: #cccccc;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.ad-btn {
+    background-color: transparent;
+    color: #D8B4F8;
+    border: 1px solid #D8B4F8;
+    padding: 8px 16px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.ad-btn:hover {
+    background-color: #D8B4F8;
+    color: #000000;
+}
+
+/* Form Section (Featuring Drop-down, Text field, Tick box, Circle click) */
+.form-section {
+    width: 75%;
+    max-width: 800px;
+    margin: 40px auto 60px auto;
+    background-color: #111111;
+    border: 2px solid #99F6E4;
+    padding: 30px;
+}
+
+.form-section h2 {
+    color: #99F6E4;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* 1. Text Field & Drop-down styling */
+.form-group input[type="text"], 
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    background-color: #000000;
+    border: 1px solid #D8B4F8;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    box-sizing: border-box;
+}
+
+/* 3. Circle Click (Radio Buttons) & 4. Tick Box */
+.radio-group label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+}
+
+/* Submit Button (Non-working) */
+.submit-btn {
+    background-color: #99F6E4;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    cursor: not-allowed; /* Indicates non-working submission per instructions */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0a0a0a;
+    border-top: 1px solid #222222;
+    color: #888888;
+    font-size: 12px;
+}
+
+.page-heading {
+    width: 75%;
+    max-width: 900px;
+    margin: 40px auto 20px;
+    text-align: center;
+}
+
+.page-heading h2 {
+    color: #D8B4F8;
+    font-size: 28px;
+}
+
+.profile-grid,
+.gallery-grid {
+    width: 75%;
+    max-width: 900px;
+    margin: 30px auto 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.profile-card,
+.gallery-item {
+    background-color: #111111;
+    border: 2px solid #99F6E4;
+    padding: 22px;
+    text-align: center;
+}
+
+.profile-monogram {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #D8B4F8;
+    color: #000000;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.profile-card h3 {
+    color: #99F6E4;
+    margin-bottom: 5px;
+}
+
+.profile-role {
+    color: #D8B4F8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery-item {
+    margin: 0;
+    padding: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border: 1px solid #D8B4F8;
+}
+
+.gallery-item figcaption {
+    margin-top: 10px;
+    color: #99F6E4;
+}
+
+.biography {
+    width: 75%;
+    max-width: 800px;
+    margin: 40px auto 60px;
+    background-color: #111111;
+    border-left: 4px solid #99F6E4;
+    padding: 30px;
+    line-height: 1.7;
+}
+
+.biography h2 {
+    color: #D8B4F8;
+}
+
+.fact-box {
+    margin-top: 25px;
+    border: 2px solid #D8B4F8;
+    padding: 15px 25px;
+}
+
+.fact-box h3 {
+    color: #99F6E4;
+}
+
+.contact-page {
+    margin-top: 20px;
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #000000;
+    border: 1px solid #D8B4F8;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+@media (max-width: 760px) {
+    body {
+        padding-top: 155px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 6px 8px;
+    }
+
+    .profile-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section,
+    .content-section,
+    .ad-section,
+    .form-section,
+    .page-heading,
+    .profile-grid,
+    .gallery-grid,
+    .biography {
+        width: 88%;
+    }
+
+    .hero-overlay-text {
+        position: static;
+        transform: none;
+        width: 100%;
+    }
+}

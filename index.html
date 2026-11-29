@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catherine Cárdenas - IT & Style</title>
+    <link rel="icon" type="image/png" href="Cathy.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Pinned Top Bar -->
+    <div class="top-bar">
+        <header>
+            <h1>Catherine Cárdenas</h1>
+        </header> 
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="transcript.html">Transcript</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Home Page Content: Artsy Hero Section with Quote Over Image -->
+    <section id="Home" class="hero-section">
+        <div class="hero-image-container">
+            <img src="TechFlower.jpg" alt="Tech Flower" class="TechFlower">
+            <div class="hero-overlay-text">
+                <h2>Designing the Future</h2>
+                <p>“The Analytical Engine weaves algebraic patterns <br> just as the Jacquard loom weaves flowers and leaves.<br> It can follow any sequence of instructions to innovate new solutions.”<br><em>- Ada Lovelace</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content: Where Logic Meets Creativity & Tech/Fashion Balance -->
+    <section class="content-section">
+        <h2>Where Logic Meets Creativity</h2>
+        <p>I’m an Information Technology student who views code and personal style through the same lens: both are structural, creative, and uniquely functional. While my days are packed with Linux builds, logic diagrams, and hardware configurations—from exploring Raspberry Pi OS environments to network troubleshooting—I treat fashion as a daily reset.</p>
+        <p>Putting together an intentional outfit before a long, stressful day of debugging isn't about vanity; it’s a creative ritual that sets my focus, boosts my confidence, and prevents burnout. Being a stylish tech girl means embracing both exact logic and expressive art.</p>
+    </section>
+
+    <!-- Made-Up Book Advertisement Section: Women in IT & Cyber Couture -->
+    <aside class="ad-section">
+        <span class="ad-badge">Featured Reading</span>
+        <h3>Women in IT: Cyber Couture & Code</h3>
+        <p>Discover how trailblazing women are merging digital architecture, software engineering, and high fashion aesthetics. A must-read exploration of technical precision meets creative design.</p>
+        <button class="ad-btn">Explore Book Chapter</button>
+    </aside>
+
+    <!-- Interactive Form Section (Fulfilling all 4 input requirements) -->
+    <section class="form-section">
+        <h2>Tech & Style Feedback Portal</h2>
+        <p>Share your thoughts on technology, style, and digital innovation.</p>
+        
+        <form onsubmit="return false;">
+            <!-- 1. Text Field -->
+            <div class="form-group">
+                <label for="username">Your Name:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your name">
+            </div>
+
+            <!-- 2. Drop-Down Select -->
+            <div class="form-group">
+                <label for="tech-interest">Primary Tech Focus:</label>
+                <select id="tech-interest" name="tech-interest">
+                    <option value="raspberrypi">Raspberry Pi & Debian Systems</option>
+                    <option value="networking">Network Troubleshooting & Hardware</option>
+                    <option value="webdev">HTML/CSS & Web UI Design</option>
+                    <option value="coding">C++ Programming</option>
+                </select>
+            </div>
+
+            <!-- 3. Circle Click (Radio Buttons) -->
+            <div class="form-group">
+                <label>How do you balance tech and creativity?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="balance" value="daily"> Daily style routine</label>
+                    <label><input type="radio" name="balance" value="projects"> Through coding and design</label>
+                </div>
+            </div>
+
+            <!-- 4. Tick Box (Checkbox) -->
+            <div class="form-group checkbox-group">
+                <label><input type="checkbox" name="subscribe"> Send me updates on tech & fashion editorials</label>
+            </div>
+
+            <!-- Submit Button (Non-working per instructions) -->
+            <button type="submit" class="submit-btn">Submit Response</button>
+        </form>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>2026 Catherine Cárdenas • Built for Fundamentals of Computing</p>
+    </footer>
+
+</body>
+</html>
