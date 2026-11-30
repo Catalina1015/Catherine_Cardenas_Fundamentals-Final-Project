@@ -9,10 +9,10 @@ body {
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    padding-top: 130px; /* Prevents content from sliding under fixed top bar */
+    padding-top: 130px; 
 }
 
-/* Fixed Top Bar Navigation */
+/*Navigation */
 .top-bar {
     position: fixed;
     top: 0;
@@ -20,7 +20,7 @@ body {
     z-index: 1000;
     background-color: #000000;
     width: 100%;
-    border-bottom: 2px solid #D8B4F8; /* Pastel Purple accent border */
+    border-bottom: 2px solid #D8B4F8;
 }
 
 header {
@@ -33,7 +33,7 @@ header h1 {
     margin: 0;
     font-size: 22px;
     letter-spacing: 2px;
-    color: #D8B4F8; /* Pastel Purple */
+    color: #D8B4F8; 
 }
 
 nav ul {
@@ -74,22 +74,29 @@ nav ul li a.active {
 }
 
 .hero-section {
-    width: 85%;
+    width: 100%;
+    max-width: 100%;
     margin: 30px auto;
     text-align: center;
 }
 
 .hero-image-container {
     position: relative;
-    display: inline-block;
-    max-width: 800px;
+    display:block;
+    max-width: 100%;
     width: 100%;
-    border: 3px solid #D8B4F8; 
+    margin: 0;
+    border-top: 3px solid #D8B4F8;
+    border-bottom: 3px solid #D8B4F8;
+    border-left: 3px solid #D8B4F8;
+    border-right: 3px solid #D8B4F8;
 }
 
 .TechFlower {
     width: 100%;
-    height: auto;
+    height: 82vh;
+    object-fit: cover;
+    object-position: center;
     display: block;
     filter: brightness(0.9);
 }
@@ -139,7 +146,7 @@ nav ul li a.active {
     color: #e0e0e0;
 }
 
-/* Made-Up Book Advertisement Section */
+/* Book Advertisement Section */
 .ad-section {
     width: 75%;
     max-width: 800px;
@@ -185,7 +192,7 @@ nav ul li a.active {
     color: #000000;
 }
 
-/* Form Section (Featuring Drop-down, Text field, Tick box, Circle click) */
+/* Form Section */
 .form-section {
     width: 75%;
     max-width: 800px;
@@ -211,7 +218,6 @@ nav ul li a.active {
     font-size: 14px;
 }
 
-/* 1. Text Field & Drop-down styling */
 .form-group input[type="text"], 
 .form-group select {
     width: 100%;
@@ -223,7 +229,6 @@ nav ul li a.active {
     box-sizing: border-box;
 }
 
-/* 3. Circle Click (Radio Buttons) & 4. Tick Box */
 .radio-group label {
     display: inline-block;
     margin-right: 20px;
@@ -233,8 +238,6 @@ nav ul li a.active {
 .checkbox-group label {
     font-weight: normal;
 }
-
-/* Submit Button (Non-working) */
 .submit-btn {
     background-color: #99F6E4;
     color: #000000;
@@ -354,6 +357,15 @@ footer {
     color: #99F6E4;
 }
 
+.profile-img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 2px solid #D8B4F8;
+}
 .contact-page {
     margin-top: 20px;
 }
@@ -367,6 +379,87 @@ footer {
     font-family: Georgia, serif;
     box-sizing: border-box;
     resize: vertical;
+}
+
+/* Transcript Page*/
+.transcript-section {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto 60px auto;
+    background-color: #111111;
+    border: 2px solid #D8B4F8;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+ .grades {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 3px solid #99F6E4;
+}
+
+.name-container {
+    text-align: center;
+}
+
+.CATHERINE-CÁRDENAS {
+    font-family: Georgia, Garamond, serif;
+    font-size: 18px;
+    background-color: #1b1624;
+    color: #D8B4F8;
+    padding: 6px 14px;
+    border-radius: 4px;
+    display: inline-block;
+    border: 2px solid #D8B4F8;
+}
+
+.transcript-heading {
+    text-align: center;
+    color: #99F6E4;
+    margin-top: 20px;
+}
+
+/* Outer border must have a double line */
+.transcript-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 4px double #D8B4F8;
+    background-color: #09090b;
+}
+
+.transcript-table th,
+.transcript-table td {
+    border: 1px solid #2e2e38;
+    padding: 10px;
+    text-align: left;
+}
+
+.transcript-table th {
+    background-color: #181820;
+    color: #D8B4F8;
+}
+
+.aint-name-cell {
+    background-color: #17332e;
+    color: #99F6E4;
+    font-weight: bold;
+}
+
+.transcript-footer-word {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 16px;
+    text-transform: lowercase;
+    font-weight: bold;
+    color: #D8B4F8;
 }
 
 @media (max-width: 760px) {
@@ -396,13 +489,33 @@ footer {
     .page-heading,
     .profile-grid,
     .gallery-grid,
-    .biography {
+    .biography,
+    .transcript-section {
         width: 88%;
+        padding: 20px;
     }
 
-    .hero-overlay-text {
-        position: static;
-        transform: none;
-        width: 100%;
-    }
+   .hero-section {
+    width: 95%;
+    max-width: 1200px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.hero-image-container {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 3px solid #D8B4F8;
+}
+
+.TechFlower {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.9);
+}
 }
